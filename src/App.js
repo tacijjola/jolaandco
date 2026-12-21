@@ -88,7 +88,7 @@ export default function App() {
             </div>
             <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
               <h3 className="text-xl font-semibold mb-2">BI, data modelling &amp; quality</h3>
-              <p className="text-navySlate text-sm leading-relaxed">SQL (MS SQL, Databricks), DAX and Power Query. Power BI built backwards from the decision, dimensional / star-schema modelling on Azure Databricks, with automated integrity checks built in so the numbers hold up. Currently extending this into Python (pandas), with daily practice.</p>
+              <p className="text-navySlate text-sm leading-relaxed">SQL (MS SQL, Databricks), DAX and Power Query. Power BI built backwards from the decision, dimensional / star-schema modelling on Azure Databricks, with automated integrity checks built in so the numbers hold up.</p>
             </div>
           </div>
         </div>
@@ -174,7 +174,7 @@ export default function App() {
               <h3 className="text-lg font-bold mb-2">Power BI Data Analyst (PL-300)</h3>
               <p className="text-sm text-navySlate mb-3">
                 Microsoft exam passed 2023. Data modelling, visualisation and BI — core to every
-                dashboard and reporting engagement. Currently studying for DP-600, Fabric Analytics Engineer.
+                dashboard and reporting engagement.
               </p>
               <p className="text-sm font-semibold text-goldenWheat">Microsoft · 2023–2024</p>
             </div>

@@ -20,6 +20,7 @@ export default function App() {
             <a href="#what-i-do" className="text-navySlate hover:text-goldenWheat text-sm">What I do</a>
             <a href="#projects" className="text-navySlate hover:text-goldenWheat text-sm">Projects</a>
             <a href="/portfolio.html" className="text-navySlate hover:text-goldenWheat text-sm">Portfolio</a>
+            <a href="/services.html" className="text-navySlate hover:text-goldenWheat text-sm">Services</a>
             <a href="#certifications" className="text-navySlate hover:text-goldenWheat text-sm">Certifications</a>
             <a href="#about" className="text-navySlate hover:text-goldenWheat text-sm">About</a>
             <a href="#contact" className="text-navySlate hover:text-goldenWheat text-sm">Contact</a>
@@ -40,26 +41,23 @@ export default function App() {
       <section id="top" className="py-16 px-4 bg-lightStone text-center">
         <div className="max-w-4xl mx-auto">
           <p className="text-goldenWheat text-sm font-semibold tracking-widest uppercase mb-3">Project &amp; Operations Coordinator · Reporting &amp; Power BI · EV &amp; Energy</p>
-          <h2 className="text-4xl font-semibold mb-4">
-            I specify solutions that can actually be built — because I'm the one who builds them.
-          </h2>
+          <h1 className="text-4xl font-semibold mb-4">
+            Project Coordination with a Data-Driven Approach
+          </h1>
           <p className="text-lg font-medium text-goldenWheat mb-6">
-            SQL · Azure Databricks · Power BI · DAX · Data quality checks · Automation
+            Project coordination, reporting and practical automation to help small businesses work more efficiently.
           </p>
           <p className="text-lg text-navySlate mb-6">
-            About five years in energy and EV infrastructure across 8+ European markets, in project and
-            deployment coordination roles where I ran the requirements sessions, mapped the processes and built the reporting
-            behind them — the business analysis, whatever the job title said. Over the last two years
-            I've formalised that practice: AgilePM® Practitioner, BPMN 2.0 and UML.
+            I'm Jola. I've spent 18 years in sales operations, project coordination and administration.
+            At E.ON Drive Infrastructure I coordinated 50+ EV charging projects at once, across four
+            departments. I kept the deadlines, chased the actions, and built the reports that showed
+            where things stood.
           </p>
-          <p className="text-lg text-navySlate mb-6">
-            <strong>Transition Monitor</strong> is the whole method in one place — 20 business requirements
-            traced through 43 functional requirements to a Jira backlog, AS-IS and TO-BE process models,
-            a governed star schema and a decision log. The documentation is public, so you don't have to
-            take my word for any of it.
+          <p className="text-lg text-navySlate mb-8">
+            That's still how I work. I keep the project moving, and I make sure the numbers behind it are right.
           </p>
           <div className="flex justify-center gap-4 flex-wrap">
-            <a href="/transition-monitor.html" className="bg-goldenWheat text-lightStone px-6 py-3 rounded-xl shadow hover:bg-sage transition">See the work</a>
+            <a href="#projects" className="bg-goldenWheat text-lightStone px-6 py-3 rounded-xl shadow hover:bg-sage transition">See my work</a>
             <a href="Jola-Tacij-CV.pdf" target="_blank" rel="noopener noreferrer" className="border border-goldenWheat text-goldenWheat px-6 py-3 rounded-xl hover:bg-goldenWheat hover:text-lightStone transition">Download CV</a>
           </div>
         </div>
@@ -70,45 +68,60 @@ export default function App() {
         <div className="max-w-5xl mx-auto">
           <h2 className="text-3xl font-bold mb-4 text-center">What I do</h2>
           <p className="text-center text-navySlate max-w-2xl mx-auto mb-12">
-            The analysis that happens before anyone writes code — and the reporting that comes after it.
-            Most people do one or the other.
+            Coordination comes first. The reporting and automation make it easier to run.
           </p>
           <div className="grid md:grid-cols-2 gap-6">
             <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-              <h3 className="text-xl font-semibold mb-2">Requirements &amp; traceability</h3>
-              <p className="text-navySlate text-sm leading-relaxed">Gather and reconcile conflicting requirements across teams and markets. Numbered business, functional and non-functional requirements, each traceable to a design, a backlog story and a test — so a year later someone can ask why the system does what it does, and get an answer.</p>
+              <h3 className="text-xl font-semibold mb-2">Project coordination</h3>
+              <p className="text-navySlate text-sm leading-relaxed">Timelines, suppliers, contractors and open actions, all in one place. I take the minutes, follow up on what was agreed, and flag risks while there's still time to fix them.</p>
             </div>
             <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-              <h3 className="text-xl font-semibold mb-2">Process &amp; systems analysis</h3>
-              <p className="text-navySlate text-sm leading-relaxed">AS-IS and TO-BE process design in BPMN 2.0, system behaviour in UML, modelled in Enterprise Architect — so a process map becomes a specification a delivery team can actually build from.</p>
+              <h3 className="text-xl font-semibold mb-2">Sales &amp; operations support</h3>
+              <p className="text-navySlate text-sm leading-relaxed">Quotes, tenders, orders, contracts and CRM records. I've done this work since 2008, including nine years in UK sales support and showroom management. I know how much depends on getting the details right.</p>
             </div>
             <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-              <h3 className="text-xl font-semibold mb-2">Agile delivery</h3>
-              <p className="text-navySlate text-sm leading-relaxed">AgilePM® Practitioner. In the AgilePM/DSDM team model the Business Analyst is a defined role, bridging business and technical interests. Epics and stories in Jira, documentation and decision logs in Confluence, delivery across multi-country programmes.</p>
+              <h3 className="text-xl font-semibold mb-2">Reporting &amp; Power BI</h3>
+              <p className="text-navySlate text-sm leading-relaxed">Clear status reports and Power BI dashboards, built with DAX, Power Query and SQL. I agree what each number means before I build, and I train the people who will use it.</p>
             </div>
             <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-              <h3 className="text-xl font-semibold mb-2">BI, data modelling &amp; quality</h3>
-              <p className="text-navySlate text-sm leading-relaxed">Advanced SQL, DAX and Power Query. Power BI built backwards from the decision, dimensional / star-schema modelling on Azure Databricks, with automated integrity checks built in so the numbers hold up. Currently extending this into Python (pandas), with daily practice.</p>
+              <h3 className="text-xl font-semibold mb-2">Practical automation</h3>
+              <p className="text-navySlate text-sm leading-relaxed">Repetitive admin is often the easiest thing to fix. I map how the work happens today, then automate the parts that repeat, using Make, Power Automate or Claude Code.</p>
             </div>
           </div>
+          <p className="text-center mt-10 text-navySlate">
+            Running a small business? <a href="/services.html" className="text-sage font-semibold underline hover:text-goldenWheat">See how I can help →</a>
+          </p>
         </div>
       </section>
 
       <section id="projects" className="py-16 px-4 bg-lightStone">
         <div className="max-w-5xl mx-auto">
           <h2 className="text-3xl font-bold mb-3 text-center">Case Studies</h2>
-          <p className="text-center text-navySlate mb-8">How I've solved real problems for energy, infrastructure, and operations teams.</p>
+          <p className="text-center text-navySlate mb-8">Coordination work first, then the reporting and automation behind it.</p>
 
-          {/* Featured case study — links to the full portfolio */}
-          <a href="/transition-monitor.html"
-             className="block border border-goldenWheat bg-sandBeige rounded-xl p-6 mb-12 hover:shadow-lg transition">
-            <span className="text-xs font-bold text-goldenWheat uppercase tracking-widest">Featured case study</span>
+          {/* Featured case study: coordination */}
+          <a href="/portfolio.html#coordination"
+             className="block border border-goldenWheat bg-sandBeige rounded-xl p-6 mb-6 hover:shadow-lg transition">
+            <span className="text-xs font-bold text-goldenWheat uppercase tracking-widest">Project coordination · E.ON Drive</span>
             <h3 className="text-xl font-semibold mt-2 mb-2">
-              Transition Monitor — a 15-day manual scorecard, redesigned as a governed process
+              50+ charging projects, four departments, one agreed status
             </h3>
             <p className="text-sm text-navySlate opacity-80 mb-3">
-              Business analysis end to end: AS-IS and TO-BE process models in BPMN 2.0, a star schema that
-              makes every published number traceable, and wireframes annotated with their requirement IDs.
+              Engineering, Procurement, Finance and Commercial each had their own idea of what "complete" meant.
+              I got them onto one set of definitions, and no statutory grid-connection deadline was missed.
+            </p>
+            <span className="text-sm font-semibold text-sage">Read the case study →</span>
+          </a>
+
+          <a href="/transition-monitor.html"
+             className="block border border-gray-200 bg-white rounded-xl p-6 mb-6 hover:shadow-lg transition">
+            <span className="text-xs font-bold text-sage uppercase tracking-widest">Process design · Portfolio project</span>
+            <h3 className="text-xl font-semibold mt-2 mb-2">
+              Transition Monitor: a 15-day manual scorecard, redesigned
+            </h3>
+            <p className="text-sm text-navySlate opacity-80 mb-3">
+              The client is fictional and the energy data is real. I mapped the process as it was, designed a better one,
+              and wrote down every requirement and decision. The full documentation is public.
             </p>
             <span className="text-sm font-semibold text-sage">Read the full case study →</span>
           </a>
@@ -174,7 +187,7 @@ export default function App() {
               <h3 className="text-lg font-bold mb-2">Power BI Data Analyst (PL-300)</h3>
               <p className="text-sm text-navySlate mb-3">
                 Microsoft exam passed 2023. Data modelling, visualisation and BI — core to every
-                dashboard and reporting engagement. Currently studying for DP-600, Fabric Analytics Engineer.
+                dashboard and reporting engagement.
               </p>
               <p className="text-sm font-semibold text-goldenWheat">Microsoft · 2023–2024</p>
             </div>
@@ -254,7 +267,7 @@ export default function App() {
         <div className="max-w-xl mx-auto text-center">
           <h2 className="text-3xl font-bold mb-4">Get in touch</h2>
           <p className="mb-8 text-navySlate">
-            Open to project and operations coordinator roles in EV and energy across Europe (remote, contract or B2B), and to project work through Jola &amp; Co. Email is the fastest route.
+            I'm open to remote project and operations coordination roles across Europe, and to project work with small businesses through Jola &amp; Co. Email is the fastest way to reach me.
           </p>
           <div className="flex justify-center gap-3 flex-wrap">
             <a href="mailto:jola@jolaandco.com" className="bg-goldenWheat text-lightStone px-6 py-3 rounded-xl shadow hover:bg-sage transition">Email Me</a>
@@ -268,7 +281,7 @@ export default function App() {
         <p className="text-goldenWheat tracking-widest uppercase text-xs mb-2">Project &amp; Operations · Reporting &amp; Power BI · EV &amp; Energy</p>
         <p>© {new Date().getFullYear()} Jola Tacij · <a href="mailto:jola@jolaandco.com" className="underline hover:text-goldenWheat">jola@jolaandco.com</a></p>
         <p className="mt-1 text-gray-400">SQL · Azure Databricks · Power BI · DAX · Make · n8n · BPMN 2.0 · Remote</p>
-        <p className="mt-3 text-xs text-gray-400"><a href="/services.html" className="hover:text-goldenWheat">Consulting services</a> · <a href="/privacy" className="hover:text-goldenWheat">Privacy &amp; cookies</a> · <button type="button" data-cookie-settings className="hover:text-goldenWheat">Cookie settings</button></p>
+        <p className="mt-3 text-xs text-gray-400"><a href="/services.html" className="hover:text-goldenWheat">Services for small businesses</a> · <a href="/privacy" className="hover:text-goldenWheat">Privacy &amp; cookies</a> · <button type="button" data-cookie-settings className="hover:text-goldenWheat">Cookie settings</button></p>
       </footer>
 
     </div>

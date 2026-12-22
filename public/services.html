@@ -318,6 +318,23 @@
     .service-card p { font-size: .87rem; color: var(--muted); line-height: 1.65; }
     .service-tag { margin-top: 1.2rem; }
 
+    /* ─── Motion explainers ─── */
+    #how { padding-bottom: 6rem; }
+    #how h2 { font-size: 1.9rem; font-weight: 800; margin-bottom: .5rem; }
+    #how .subtitle { color: var(--muted); margin-bottom: 3rem; max-width: 620px; }
+    .motion-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; max-width: 860px; }
+    @media(max-width:720px){ .motion-grid { grid-template-columns: 1fr; max-width: 420px; } }
+    .motion-item video {
+      display: block; width: 100%; aspect-ratio: 4 / 5;
+      border-radius: 14px; border: 1px solid var(--border); background: #1f2633;
+    }
+    .motion-item .step {
+      font-size: .72rem; font-weight: 700; letter-spacing: .12em;
+      text-transform: uppercase; color: var(--accent-ink); margin: 1.1rem 0 .3rem;
+    }
+    .motion-item h4 { font-size: 1.05rem; font-weight: 700; margin-bottom: .4rem; }
+    .motion-item p { font-size: .87rem; color: var(--muted); line-height: 1.65; }
+
     /* ─── CTA ─── */
     #contact {
       padding: 6rem 0;
@@ -352,6 +369,8 @@
       .nav-links { display: none; }
     }
   </style>
+<!-- Cookie banner + Google Analytics 4 (loads GA only after Accept). Shared by every page. -->
+<script src="/consent.js"></script>
 </head>
 <body>
 
@@ -391,6 +410,30 @@
           brief with findings and recommendations. Fast, focused, actionable.
         </p>
         <div class="service-tag"><span class="tag">Great for: Startups &amp; scale-ups</span></div>
+      </div>
+      <div class="service-card">
+        <div class="price">Data Clean-Up</div>
+        <div class="price-sub">Fixed scope · 3–5 days</div>
+        <h4>Messy Exports, Made Reliable</h4>
+        <p>
+          The export that needs an hour of fixing before anyone can use it — duplicate
+          rows, mixed date formats, "n/a" where a number should be. I turn the clean-up
+          into repeatable steps in Power Query or SQL, so next week's file cleans itself,
+          and hand over a short log of what was wrong and how it is now handled.
+        </p>
+        <div class="service-tag"><span class="tag">Great for: Teams living in spreadsheet exports</span></div>
+      </div>
+      <div class="service-card">
+        <div class="price">Data Model</div>
+        <div class="price-sub">Fixed scope · 4–5 weeks</div>
+        <h4>One Definition of Every Number</h4>
+        <p>
+          When operations, finance and the board deck each report a different figure for
+          the same thing, the problem is the model, not the people. I rebuild it as a
+          star schema with every measure defined once, so each report draws on the same
+          number — documented, so your team can extend it without me.
+        </p>
+        <div class="service-tag"><span class="tag">Great for: Teams whose reports disagree</span></div>
       </div>
       <div class="service-card">
         <div class="price">Power BI Build</div>
@@ -455,6 +498,40 @@
   </div>
 </section>
 
+<!-- ═══════════════════════════ HOW IT FITS ═══════════════════════════ -->
+<section id="how">
+  <div class="container">
+    <div class="section-label">Clean · Model · Report</div>
+    <h2>Clean first. Then model.</h2>
+    <p class="subtitle">
+      Standard reports only hold up when the data underneath is clean and every number
+      is defined once. Two short animations show the idea — about 30 seconds each, no sound.
+    </p>
+    <div class="motion-grid">
+      <div class="motion-item">
+        <video controls muted loop playsinline preload="none"
+               poster="/videos/sheet-to-reports.jpg"
+               aria-label="Animation: cleaning the same messy table in Excel, Power Query, SQL and Databricks">
+          <source src="/videos/sheet-to-reports.mp4" type="video/mp4" />
+        </video>
+        <div class="step">Step 1 · Clean</div>
+        <h4>From one Excel formula to steps that replay</h4>
+        <p>The same messy table, cleaned four ways — Excel, Power Query, SQL, Databricks. The tools change; the aim is a clean-up nobody has to redo next week.</p>
+      </div>
+      <div class="motion-item">
+        <video controls muted loop playsinline preload="none"
+               poster="/videos/model-to-decisions.jpg"
+               aria-label="Animation: five files with five different totals replaced by one data model and standard reports">
+          <source src="/videos/model-to-decisions.mp4" type="video/mp4" />
+        </video>
+        <div class="step">Step 2 · Model</div>
+        <h4>One question, five different answers</h4>
+        <p>Five files, five totals for the same week. One model with one definition of the number puts every report — and every decision — on the same figure.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ═══════════════════════════ CTA ═══════════════════════════ -->
 <section id="contact">
   <div class="container">
@@ -478,9 +555,13 @@
 
 <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
 <footer>
-  <p>© 2026 Jola Tacij &amp; Co. · BI &amp; Data Analyst · Remote · Europe</p>
+  <p>© 2026 Jola Tacij &amp; Co. · Project &amp; Operations Coordinator · Remote · Europe</p>
   <p style="margin-top:.7rem;font-size:.85rem;opacity:.75">
     <a href="/portfolio.html" style="color:inherit">Case studies &amp; portfolio</a>
+  </p>
+  <p style="margin-top:.5rem;font-size:.8rem;opacity:.75">
+    <a href="/privacy" style="color:inherit">Privacy &amp; cookies</a> ·
+    <button type="button" data-cookie-settings>Cookie settings</button>
   </p>
 </footer>
 

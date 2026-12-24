@@ -2,6 +2,31 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Bespoke Sans (Fontshare, ITF Free Font License), self-hosted: no third-party font requests */
+@font-face {
+  font-family: 'Bespoke Sans';
+  src: url('./fonts/bespoke-sans-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Bespoke Sans';
+  src: url('./fonts/bespoke-sans-500.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Bespoke Sans';
+  src: url('./fonts/bespoke-sans-700.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+html { scroll-behavior: smooth; }
+
 html, body {
   margin: 0;
   padding: 0;
